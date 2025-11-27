@@ -1,0 +1,1 @@
+print("si vamos a acabar antes de las 1:30")
